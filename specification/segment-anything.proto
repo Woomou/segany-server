@@ -1,0 +1,17 @@
+// protobuf版本
+syntax = "proto3";
+
+// 请求一次SAM服务，无状态执行
+message SegmentAnythingRequest {
+  bytes input_image = 1;
+}
+
+// rpc响应的定义
+message SegmentAnythingReply {
+  bytes output_mask = 1;
+}
+
+// rpc服务的定义，两个函数
+service SegmentAnythingService {
+  rpc DirectAccessSAM (SegmentAnythingRequest) returns (SegmentAnythingReply) {}
+}

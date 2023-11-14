@@ -1,0 +1,5 @@
+{
+    "sam_model_onnx_path" : "assets/vit_l_embed.onnx",
+    "preprocess_model_onnx_path" : "assets/sam_preprocess_vit_l.onnx",
+    "grpc_address": "127.0.0.1:1001"
+}
