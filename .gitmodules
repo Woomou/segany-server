@@ -1,0 +1,3 @@
+[submodule "segment-anything-cpp-wrapper"]
+	path = segment-anything-cpp-wrapper
+	url = https://github.com/dinglufe/segment-anything-cpp-wrapper.git
